@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CourseHub.Applicaion/CourseHub.Applicaion.csproj" />
+  <Project Path="CourseHub.Domain/CourseHub.Domain.csproj" />
+  <Project Path="CourseHub.Infrastructure/CourseHub.Infrastructure.csproj" />
+  <Project Path="CourseHub.WebApi/CourseHub.WebApi.csproj" />
+</Solution>

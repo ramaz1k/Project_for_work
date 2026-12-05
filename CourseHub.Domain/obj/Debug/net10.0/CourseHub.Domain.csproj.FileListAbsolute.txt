@@ -1,0 +1,11 @@
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\bin\Debug\net10.0\CourseHub.Domain.deps.json
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\bin\Debug\net10.0\CourseHub.Domain.dll
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\bin\Debug\net10.0\CourseHub.Domain.pdb
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.AssemblyInfoInputs.cache
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.AssemblyInfo.cs
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.dll
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\refint\CourseHub.Domain.dll
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.pdb
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\ref\CourseHub.Domain.dll

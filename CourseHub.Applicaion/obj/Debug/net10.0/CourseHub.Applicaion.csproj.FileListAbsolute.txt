@@ -1,0 +1,15 @@
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\bin\Debug\net10.0\CourseHub.Applicaion.deps.json
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\bin\Debug\net10.0\CourseHub.Applicaion.dll
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\bin\Debug\net10.0\CourseHub.Applicaion.pdb
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\bin\Debug\net10.0\CourseHub.Domain.dll
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\bin\Debug\net10.0\CourseHub.Domain.pdb
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\obj\Debug\net10.0\CourseHub.Applicaion.csproj.AssemblyReference.cache
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\obj\Debug\net10.0\CourseHub.Applicaion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\obj\Debug\net10.0\CourseHub.Applicaion.AssemblyInfoInputs.cache
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\obj\Debug\net10.0\CourseHub.Applicaion.AssemblyInfo.cs
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\obj\Debug\net10.0\CourseHub.Applicaion.csproj.CoreCompileInputs.cache
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\obj\Debug\net10.0\CourseHu.1C557AC9.Up2Date
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\obj\Debug\net10.0\CourseHub.Applicaion.dll
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\obj\Debug\net10.0\refint\CourseHub.Applicaion.dll
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\obj\Debug\net10.0\CourseHub.Applicaion.pdb
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Applicaion\obj\Debug\net10.0\ref\CourseHub.Applicaion.dll

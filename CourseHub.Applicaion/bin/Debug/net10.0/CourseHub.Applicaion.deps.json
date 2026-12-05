@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CourseHub.Applicaion/1.0.0": {
+        "dependencies": {
+          "CourseHub.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CourseHub.Applicaion.dll": {}
+        }
+      },
+      "CourseHub.Domain/1.0.0": {
+        "runtime": {
+          "CourseHub.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CourseHub.Applicaion/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CourseHub.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

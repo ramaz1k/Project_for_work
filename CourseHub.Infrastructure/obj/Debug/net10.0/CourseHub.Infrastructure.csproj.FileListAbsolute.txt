@@ -1,4 +1,5 @@
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\bin\Debug\net10.0\CourseHub.Infrastructure.deps.json
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\bin\Debug\net10.0\CourseHub.Infrastructure.runtimeconfig.json
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\bin\Debug\net10.0\CourseHub.Infrastructure.dll
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\bin\Debug\net10.0\CourseHub.Infrastructure.pdb
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\bin\Debug\net10.0\CourseHub.Applicaion.dll
@@ -10,10 +11,10 @@ C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\n
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\CourseHub.Infrastructure.AssemblyInfoInputs.cache
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\CourseHub.Infrastructure.AssemblyInfo.cs
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\CourseHub.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\CourseHub.Infrastructure.sourcelink.json
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\CourseHu.40D94F11.Up2Date
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\CourseHub.Infrastructure.dll
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\refint\CourseHub.Infrastructure.dll
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\CourseHub.Infrastructure.pdb
-C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\ref\CourseHub.Infrastructure.dll
-C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\bin\Debug\net10.0\CourseHub.Infrastructure.runtimeconfig.json
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\CourseHub.Infrastructure.genruntimeconfig.cache
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Infrastructure\obj\Debug\net10.0\ref\CourseHub.Infrastructure.dll

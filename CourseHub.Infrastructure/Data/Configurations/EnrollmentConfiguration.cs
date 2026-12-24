@@ -15,7 +15,7 @@ public class EnrollmentConfiguration : IEntityTypeConfiguration<Enrollment>
 
 
         builder.HasOne(e=>e.Course)
-        .WithMany(c=>c.enrollments)
+        .WithMany(c=>c.Enrollments)
         .HasForeignKey(e=>e.CourseId);
 
 

@@ -1,5 +1,9 @@
+using CourseHub.Applicaion.Interfaces;
 using CourseHub.Infrastructure.Data;
+using CourseHub.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
+using CourseHub.Applicaion.Services;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,17 +14,27 @@ builder.Services.AddDbContext<CourseHubDbContext>(options =>
 
 
 
+builder.Services.AddScoped<IStudentRepository,StudentRepository>();
+builder.Services.AddScoped<ICourseRepository,CourseRepository>();
+builder.Services.AddScoped<IEnrollmentRepository,EnrollmentRepository>();
+builder.Services.AddScoped<IStudentService, StudentService>();
 
 
-builder.Services.AddOpenApi();
+
+
+builder.Services.AddControllers();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+
+
+
 
 var app = builder.Build();
-
-if (app.Environment.IsDevelopment())
-{
-    app.MapOpenApi();
-}
 app.UseHttpsRedirection();
+app.UseSwagger();
+app.UseSwaggerUI();
 
+app.MapControllers();
 app.Run();
 

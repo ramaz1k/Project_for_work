@@ -12,7 +12,7 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace CourseHub.Infrastructure.Migrations
 {
     [DbContext(typeof(CourseHubDbContext))]
-    [Migration("20261205064406_InitialCreate")]
+    [Migration("20261205074301_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
@@ -113,7 +113,7 @@ namespace CourseHub.Infrastructure.Migrations
             modelBuilder.Entity("CourseHub.Domain.Entities.Enrollment", b =>
                 {
                     b.HasOne("CourseHub.Domain.Entities.Course", "Course")
-                        .WithMany("enrollments")
+                        .WithMany("Enrollments")
                         .HasForeignKey("CourseId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
@@ -131,7 +131,7 @@ namespace CourseHub.Infrastructure.Migrations
 
             modelBuilder.Entity("CourseHub.Domain.Entities.Course", b =>
                 {
-                    b.Navigation("enrollments");
+                    b.Navigation("Enrollments");
                 });
 
             modelBuilder.Entity("CourseHub.Domain.Entities.Student", b =>

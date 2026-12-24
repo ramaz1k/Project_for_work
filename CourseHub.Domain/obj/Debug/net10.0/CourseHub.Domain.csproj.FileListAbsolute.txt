@@ -5,6 +5,7 @@ C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\C
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.AssemblyInfoInputs.cache
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.AssemblyInfo.cs
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.sourcelink.json
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.dll
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\refint\CourseHub.Domain.dll
 C:\Users\Abubakr\Desktop\Project for Course\CourseHub.Domain\obj\Debug\net10.0\CourseHub.Domain.pdb

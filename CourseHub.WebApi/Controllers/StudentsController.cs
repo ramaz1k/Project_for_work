@@ -44,6 +44,17 @@ public class StudentsController : ControllerBase
             return Ok();
         }
     }
+
+    [HttpPatch("{id}")]
+    public async Task<IActionResult> UpdateNameAsync(Guid id,UpdateNameDto dto)
+    {
+        var result= await _studentService.UpdateNameAsync(id,dto);
+        if (result == false)
+        {
+            return NotFound();
+        }
+        return Ok();
+    }
 }
 
 

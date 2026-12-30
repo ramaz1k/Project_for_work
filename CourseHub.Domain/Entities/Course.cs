@@ -36,5 +36,4 @@ public class Course
         Name=name;
     }
         public ICollection<Enrollment> Enrollments {get;private set;}=new List<Enrollment>();
-
 }

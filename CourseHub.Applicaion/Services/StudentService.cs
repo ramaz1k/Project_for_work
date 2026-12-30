@@ -16,6 +16,13 @@ public class StudentService : IStudentService
     public async Task<StudentDto> CreateAsync(CreateStudentDto dto)
     {
         var student = new Student(dto.Name, dto.Email);
+        if (await _studentRepository.EmailExistsAsync(dto.Email) == true)
+        {
+            throw new Exception ("Такой эмаил занят");
+        }
+
+
+
         await _studentRepository.AddAsync(student);
 
         return new StudentDto
@@ -52,6 +59,9 @@ public class StudentService : IStudentService
 
     }
 
- 
+    public Task<bool> UpdateNameAsync(Guid id, UpdateNameDto dto)
+    {
+        return _studentRepository.UpdateNameAsync(id,dto.Name);
+    }
 
 }
